@@ -8,3 +8,6 @@
 单片机接收到数据后可以通过，将拿到数据分别用算法将x,y封装成函数进行校准计算，操控发送pwm波控制有刷电机运动。OpenMv和单片机数据同步处理实现物块抓取。
 
 具体请看代码，都有注释。
+![image](https://github.com/92710228/-/blob/main/1.jpg)
+![image](https://github.com/92710228/-/blob/main/2.jpg)
+![image](https://github.com/92710228/-/blob/main/3.jpg)
